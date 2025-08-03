@@ -1,0 +1,319 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\controllers\\openaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\controllers\\openaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\controllers\\drawingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\controllers\\drawingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\dto\\drawingcommanddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\dto\\drawingcommanddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\dto\\drawingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\dto\\drawingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\models\\drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\models\\drawing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\models\\drawingcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\models\\drawingcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\models\\promptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\models\\promptrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\drawingbotapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\drawingbotapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|c:\\users\\estyk\\desktop\\drawing-bot\\server\\drawingbotapi\\drawingbotapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CC080A09-6566-4C06-817E-57FF31AB7609}|DrawingBotApi\\DrawingBotApi.csproj|solutionrelative:drawingbotapi\\drawingbotapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DrawingDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\DrawingDTO.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\DTO\\DrawingDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\DrawingDTO.cs",
+              "RelativeToolTip": "DrawingBotApi\\DTO\\DrawingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:15:00.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DrawingCommandDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\DrawingCommandDTO.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\DTO\\DrawingCommandDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\DrawingCommandDTO.cs",
+              "RelativeToolTip": "DrawingBotApi\\DTO\\DrawingCommandDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:47:05.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpenAIController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\OpenAIController.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Controllers\\OpenAIController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\OpenAIController.cs",
+              "RelativeToolTip": "DrawingBotApi\\Controllers\\OpenAIController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAawBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T18:56:13.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DrawingsController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\DrawingsController.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Controllers\\DrawingsController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\DrawingsController.cs",
+              "RelativeToolTip": "DrawingBotApi\\Controllers\\DrawingsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:09:19.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DrawingBotApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwBkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:56:45.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\appsettings.json",
+              "RelativeDocumentMoniker": "DrawingBotApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\appsettings.json",
+              "RelativeToolTip": "DrawingBotApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T15:06:26.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Drawing.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\Drawing.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Models\\Drawing.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\Drawing.cs",
+              "RelativeToolTip": "DrawingBotApi\\Models\\Drawing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:31:08.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DrawingBotApi\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\appsettings.Development.json",
+              "RelativeToolTip": "DrawingBotApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T18:58:47.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "DrawingBotApi\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:58:02.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "DrawingBotApi\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:44:52.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DrawingCommand.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\DrawingCommand.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Models\\DrawingCommand.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\DrawingCommand.cs",
+              "RelativeToolTip": "DrawingBotApi\\Models\\DrawingCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:45:54.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PromptRequest.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\PromptRequest.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Models\\PromptRequest.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\PromptRequest.cs",
+              "RelativeToolTip": "DrawingBotApi\\Models\\PromptRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:45:34.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Models\\User.cs",
+              "RelativeToolTip": "DrawingBotApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:45:57.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Mapper.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Mapper.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Mapper.cs",
+              "RelativeToolTip": "DrawingBotApi\\Mapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T18:50:23.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Program.cs",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Program.cs",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Program.cs",
+              "RelativeToolTip": "DrawingBotApi\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T15:04:44.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DrawingBotApi.csproj",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DrawingBotApi.csproj",
+              "RelativeDocumentMoniker": "DrawingBotApi\\DrawingBotApi.csproj",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DrawingBotApi.csproj",
+              "RelativeToolTip": "DrawingBotApi\\DrawingBotApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-30T14:55:14.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DrawingBotApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DrawingBotApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T18:59:10.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DrawingBotApi.http",
+              "DocumentMoniker": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DrawingBotApi.http",
+              "RelativeDocumentMoniker": "DrawingBotApi\\DrawingBotApi.http",
+              "ToolTip": "C:\\Users\\estyk\\Desktop\\drawing-bot\\server\\DrawingBotApi\\DrawingBotApi.http",
+              "RelativeToolTip": "DrawingBotApi\\DrawingBotApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-30T18:58:54.011Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

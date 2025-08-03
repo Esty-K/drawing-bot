@@ -1,0 +1,36 @@
+# ======================
+# Node (React frontend)
+# ======================
+client/node_modules/
+client/build/
+client/.env
+
+# ======================
+# .NET (C# backend)
+# ======================
+server/bin/
+server/obj/
+server/DrawingBotApi/bin/
+server/DrawingBotApi/obj/
+
+
+# ======================
+# Global files
+# ======================
+*.log
+*.tmp
+*.cache
+
+# ======================
+# Visual Studio / Rider / VS Code
+# ======================
+.vscode/
+.idea/
+*.user
+*.suo
+
+# ======================
+# System files
+# ======================
+.DS_Store
+Thumbs.db
